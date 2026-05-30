@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="todo.css">
+</head>
+
+<body>
+
+    <div>
+        <h1>TO DO LIST</h1>
+        <input type="text" id="task" placeholder="Enter task">
+        <button onclick="addTask()">Add Task</button>
+        <ul id="tasklist">
+            
+            <li id="default task" class="mark done">
+                <button onclick="deleteTask('default task')" class="btn1 btn2">Delete</button>
+                <button onclick="markasDone(this)" class="btn1 btn2">Mark as Done</button>
+            </li>
+
+        </ul>
+    </div>
+    <script src="todo.js"></script>
+
+</body>
